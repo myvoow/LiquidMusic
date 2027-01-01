@@ -27,4 +27,4 @@ androidx-lifecycle-runtime = { module = "androidx.lifecycle:lifecycle-runtime", 
 androidx-savedstate = { module = "androidx.savedstate:savedstate", version.ref = "androidx-savedstate" }
 
 [plugins]
-kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version = "2.4.21" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version = "2.5.0" }
